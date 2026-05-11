@@ -1,0 +1,18 @@
+username,password,name,readingLevel,preferredBookLength,role
+naveen1,123,Naveen,5,300,user
+arun1,123,Arun,7,500,user
+karthik1,123,Karthik,6,400,user
+vijay1,123,Vijay,8,600,user
+surya1,123,Surya,4,250,user
+rahul1,123,Rahul,5,350,user
+deepak1,123,Deepak,7,450,user
+ajay1,123,Ajay,6,300,user
+ravi1,123,Ravi,9,700,user
+manoj1,123,Manoj,5,200,user
+hilo,1234,H,7,100,user
+user1,1234,user dummy,8,500,user
+user2,1234,user2,9,600,user
+user3,user3,user3,10,700,user
+dharshini,1234,hema,10,887,user
+jil,jung,juk,9,666,user
+jamun,1234,janu,9,999,user

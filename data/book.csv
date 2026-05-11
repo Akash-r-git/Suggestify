@@ -1,0 +1,11 @@
+bookId,title,authorId,categories,rating,pages,difficulty
+b1,Da Vinci Code,a1,c1|c2,4.5,489,6
+b2,The Alchemist,a2,c3|c9,4.2,208,4
+b3,Harry Potter,a3,c5|c11,4.8,350,5
+b4,1984,a4,c6|c8,4.6,328,7
+b5,Steve Jobs,a5,c4|c8,4.3,600,6
+b6,Brief History of Time,a6,c7,4.4,256,8
+b7,Sapiens,a7,c8|c9,4.7,443,7
+b8,Monk Who Sold Ferrari,a8,c9|c3,4.1,198,3
+b9,Five Point Someone,a9,c6|c12,3.9,269,4
+b11,Title,a1,c1,0,0,1
